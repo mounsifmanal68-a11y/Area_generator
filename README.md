@@ -6,4 +6,5 @@ Input:
 - Enter the width: 3
 
 Output:
+
 The total area is: 15
